@@ -1,0 +1,11 @@
+medicine_code,brand_name,generic_name,manufacturer,strength,dosage_form,pack_quantity,pack_unit,sales_unit,category,schedule_type,mrp,selling_price,gst,aliases
+MED000001,Dolo 500 mg,Paracetamol,Micro Labs,500 mg,Tablet,15,Tablets,Strip,Analgesic,OTC,28.1,24.73,12,Dolo|Dolo 500 mg|Paracetamol
+MED000002,Dolo 650 mg,Paracetamol,Micro Labs,650 mg,Tablet,15,Tablets,Strip,Analgesic,OTC,31.2,27.46,12,Dolo|Dolo 650 mg|Paracetamol
+MED000003,Crocin 500 mg,Paracetamol,GSK,500 mg,Tablet,15,Tablets,Strip,Analgesic,OTC,34.3,30.18,12,Crocin|Crocin 500 mg|Paracetamol
+MED000004,Crocin 650 mg,Paracetamol,GSK,650 mg,Tablet,15,Tablets,Strip,Analgesic,OTC,37.4,32.91,12,Crocin|Crocin 650 mg|Paracetamol
+MED000005,Calpol 250 mg/5 mL,Paracetamol,GSK,250 mg/5 mL,Syrup,60,mL,Bottle,Analgesic,OTC,40.5,35.64,12,Calpol|Calpol 250 mg/5 mL|Paracetamol
+MED000006,Calpol 500 mg,Paracetamol,GSK,500 mg,Tablet,15,Tablets,Strip,Analgesic,OTC,43.6,38.37,12,Calpol|Calpol 500 mg|Paracetamol
+MED000007,Calpol 650 mg,Paracetamol,GSK,650 mg,Tablet,15,Tablets,Strip,Analgesic,OTC,46.7,41.1,12,Calpol|Calpol 650 mg|Paracetamol
+MED000008,Augmentin 375 mg,Amoxicillin + Clavulanic Acid,GSK,375 mg,Tablet,10,Tablets,Strip,Antibiotic,Schedule H,49.8,43.82,12,Augmentin|Augmentin 375 mg|Amoxicillin + Clavulanic Acid
+MED000009,Augmentin 625 mg,Amoxicillin + Clavulanic Acid,GSK,625 mg,Tablet,10,Tablets,Strip,Antibiotic,Schedule H,52.9,46.55,12,Augmentin|Augmentin 625 mg|Amoxicillin + Clavulanic Acid
+MED000010,Augmentin 1 g,Amoxicillin + Clavulanic Acid,GSK,1 g,Tablet,7,Tablets,Strip,Antibiotic,Schedule H,56.0,49.28,12,Augmentin|Augmentin 1 g|Amoxicillin + Clavulanic Acid

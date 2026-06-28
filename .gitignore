@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env
+
+# Logs
+logs/*.log
+
+# Evidence (runtime data, not source code)
+evidence/images/
+evidence/video/
+
+# Model binaries (large files — use Git LFS or download separately)
+models/**/*.bin
+models/**/*.onnx
+
+# GCP credentials
+*.json
+service_account*.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+#localdb
+*.sqlite3
+
+chroma_db/
+
+*.bat
+

@@ -1,0 +1,169 @@
+medicine_code,brand_name,generic_name,manufacturer,strength,dosage_form,pack_size,category,schedule_type,mrp,selling_price,gst,aliases
+MED000001,Dolo 500 mg,Paracetamol,Micro Labs,500 mg,Tablet,10 Tablets,Analgesic,OTC,21.35,18.79,12,Dolo|Dolo 500 mg|Paracetamol
+MED000002,Dolo 500 mg,Paracetamol,Micro Labs,500 mg,Tablet,15 Tablets,Analgesic,OTC,22.7,19.98,12,Dolo|Dolo 500 mg|Paracetamol
+MED000003,Dolo 500 mg,Paracetamol,Micro Labs,500 mg,Tablet,20 Tablets,Analgesic,OTC,24.05,21.16,12,Dolo|Dolo 500 mg|Paracetamol
+MED000004,Dolo 500 mg,Paracetamol,Micro Labs,500 mg,Tablet,30 Tablets,Analgesic,OTC,25.4,22.35,12,Dolo|Dolo 500 mg|Paracetamol
+MED000005,Dolo 500 mg,Paracetamol,Micro Labs,500 mg,Tablet,60 Tablets,Analgesic,OTC,26.75,23.54,12,Dolo|Dolo 500 mg|Paracetamol
+MED000006,Dolo 650 mg,Paracetamol,Micro Labs,650 mg,Tablet,10 Tablets,Analgesic,OTC,28.1,24.73,12,Dolo|Dolo 650 mg|Paracetamol
+MED000007,Dolo 650 mg,Paracetamol,Micro Labs,650 mg,Tablet,15 Tablets,Analgesic,OTC,29.45,25.92,12,Dolo|Dolo 650 mg|Paracetamol
+MED000008,Dolo 650 mg,Paracetamol,Micro Labs,650 mg,Tablet,20 Tablets,Analgesic,OTC,30.8,27.1,12,Dolo|Dolo 650 mg|Paracetamol
+MED000009,Dolo 650 mg,Paracetamol,Micro Labs,650 mg,Tablet,30 Tablets,Analgesic,OTC,32.15,28.29,12,Dolo|Dolo 650 mg|Paracetamol
+MED000010,Dolo 650 mg,Paracetamol,Micro Labs,650 mg,Tablet,60 Tablets,Analgesic,OTC,33.5,29.48,12,Dolo|Dolo 650 mg|Paracetamol
+MED000011,Crocin 500 mg,Paracetamol,GSK,500 mg,Tablet,10 Tablets,Analgesic,OTC,34.85,30.67,12,Crocin|Crocin 500 mg|Paracetamol
+MED000012,Crocin 500 mg,Paracetamol,GSK,500 mg,Tablet,15 Tablets,Analgesic,OTC,36.2,31.86,12,Crocin|Crocin 500 mg|Paracetamol
+MED000013,Crocin 500 mg,Paracetamol,GSK,500 mg,Tablet,20 Tablets,Analgesic,OTC,37.55,33.04,12,Crocin|Crocin 500 mg|Paracetamol
+MED000014,Crocin 500 mg,Paracetamol,GSK,500 mg,Tablet,30 Tablets,Analgesic,OTC,38.9,34.23,12,Crocin|Crocin 500 mg|Paracetamol
+MED000015,Crocin 500 mg,Paracetamol,GSK,500 mg,Tablet,60 Tablets,Analgesic,OTC,40.25,35.42,12,Crocin|Crocin 500 mg|Paracetamol
+MED000016,Crocin 650 mg,Paracetamol,GSK,650 mg,Tablet,10 Tablets,Analgesic,OTC,41.6,36.61,12,Crocin|Crocin 650 mg|Paracetamol
+MED000017,Crocin 650 mg,Paracetamol,GSK,650 mg,Tablet,15 Tablets,Analgesic,OTC,42.95,37.8,12,Crocin|Crocin 650 mg|Paracetamol
+MED000018,Crocin 650 mg,Paracetamol,GSK,650 mg,Tablet,20 Tablets,Analgesic,OTC,44.3,38.98,12,Crocin|Crocin 650 mg|Paracetamol
+MED000019,Crocin 650 mg,Paracetamol,GSK,650 mg,Tablet,30 Tablets,Analgesic,OTC,45.65,40.17,12,Crocin|Crocin 650 mg|Paracetamol
+MED000020,Crocin 650 mg,Paracetamol,GSK,650 mg,Tablet,60 Tablets,Analgesic,OTC,47.0,41.36,12,Crocin|Crocin 650 mg|Paracetamol
+MED000021,Calpol 250 mg/5 mL,Paracetamol,GSK,250 mg/5 mL,Syrup,100 mL,Analgesic,OTC,48.35,42.55,12,Calpol|Calpol 250 mg/5 mL|Paracetamol
+MED000022,Calpol 250 mg/5 mL,Paracetamol,GSK,250 mg/5 mL,Syrup,200 mL,Analgesic,OTC,49.7,43.74,12,Calpol|Calpol 250 mg/5 mL|Paracetamol
+MED000023,Calpol 500 mg,Paracetamol,GSK,500 mg,Syrup,100 mL,Analgesic,OTC,51.05,44.92,12,Calpol|Calpol 500 mg|Paracetamol
+MED000024,Calpol 500 mg,Paracetamol,GSK,500 mg,Syrup,200 mL,Analgesic,OTC,52.4,46.11,12,Calpol|Calpol 500 mg|Paracetamol
+MED000025,Calpol 650 mg,Paracetamol,GSK,650 mg,Syrup,100 mL,Analgesic,OTC,53.75,47.3,12,Calpol|Calpol 650 mg|Paracetamol
+MED000026,Calpol 650 mg,Paracetamol,GSK,650 mg,Syrup,200 mL,Analgesic,OTC,55.1,48.49,12,Calpol|Calpol 650 mg|Paracetamol
+MED000027,Augmentin 375 mg,Amoxicillin + Clavulanic Acid,GSK,375 mg,Tablet,10 Tablets,Antibiotic,Schedule H,56.45,49.68,12,Augmentin|Augmentin 375 mg|Amoxicillin + Clavulanic Acid
+MED000028,Augmentin 375 mg,Amoxicillin + Clavulanic Acid,GSK,375 mg,Tablet,15 Tablets,Antibiotic,Schedule H,57.8,50.86,12,Augmentin|Augmentin 375 mg|Amoxicillin + Clavulanic Acid
+MED000029,Augmentin 375 mg,Amoxicillin + Clavulanic Acid,GSK,375 mg,Tablet,20 Tablets,Antibiotic,Schedule H,59.15,52.05,12,Augmentin|Augmentin 375 mg|Amoxicillin + Clavulanic Acid
+MED000030,Augmentin 375 mg,Amoxicillin + Clavulanic Acid,GSK,375 mg,Tablet,30 Tablets,Antibiotic,Schedule H,60.5,53.24,12,Augmentin|Augmentin 375 mg|Amoxicillin + Clavulanic Acid
+MED000031,Augmentin 375 mg,Amoxicillin + Clavulanic Acid,GSK,375 mg,Tablet,60 Tablets,Antibiotic,Schedule H,61.85,54.43,12,Augmentin|Augmentin 375 mg|Amoxicillin + Clavulanic Acid
+MED000032,Augmentin 625 mg,Amoxicillin + Clavulanic Acid,GSK,625 mg,Tablet,10 Tablets,Antibiotic,Schedule H,63.2,55.62,12,Augmentin|Augmentin 625 mg|Amoxicillin + Clavulanic Acid
+MED000033,Augmentin 625 mg,Amoxicillin + Clavulanic Acid,GSK,625 mg,Tablet,15 Tablets,Antibiotic,Schedule H,64.55,56.8,12,Augmentin|Augmentin 625 mg|Amoxicillin + Clavulanic Acid
+MED000034,Augmentin 625 mg,Amoxicillin + Clavulanic Acid,GSK,625 mg,Tablet,20 Tablets,Antibiotic,Schedule H,65.9,57.99,12,Augmentin|Augmentin 625 mg|Amoxicillin + Clavulanic Acid
+MED000035,Augmentin 625 mg,Amoxicillin + Clavulanic Acid,GSK,625 mg,Tablet,30 Tablets,Antibiotic,Schedule H,67.25,59.18,12,Augmentin|Augmentin 625 mg|Amoxicillin + Clavulanic Acid
+MED000036,Augmentin 625 mg,Amoxicillin + Clavulanic Acid,GSK,625 mg,Tablet,60 Tablets,Antibiotic,Schedule H,68.6,60.37,12,Augmentin|Augmentin 625 mg|Amoxicillin + Clavulanic Acid
+MED000037,Augmentin 1 g,Amoxicillin + Clavulanic Acid,GSK,1 g,Tablet,10 Tablets,Antibiotic,Schedule H,69.95,61.56,12,Augmentin|Augmentin 1 g|Amoxicillin + Clavulanic Acid
+MED000038,Augmentin 1 g,Amoxicillin + Clavulanic Acid,GSK,1 g,Tablet,15 Tablets,Antibiotic,Schedule H,71.3,62.74,12,Augmentin|Augmentin 1 g|Amoxicillin + Clavulanic Acid
+MED000039,Augmentin 1 g,Amoxicillin + Clavulanic Acid,GSK,1 g,Tablet,20 Tablets,Antibiotic,Schedule H,72.65,63.93,12,Augmentin|Augmentin 1 g|Amoxicillin + Clavulanic Acid
+MED000040,Augmentin 1 g,Amoxicillin + Clavulanic Acid,GSK,1 g,Tablet,30 Tablets,Antibiotic,Schedule H,74.0,65.12,12,Augmentin|Augmentin 1 g|Amoxicillin + Clavulanic Acid
+MED000041,Augmentin 1 g,Amoxicillin + Clavulanic Acid,GSK,1 g,Tablet,60 Tablets,Antibiotic,Schedule H,75.35,66.31,12,Augmentin|Augmentin 1 g|Amoxicillin + Clavulanic Acid
+MED000042,Azithral 250 mg,Azithromycin,Alembic,250 mg,Tablet,10 Tablets,Antibiotic,Schedule H,76.7,67.5,12,Azithral|Azithral 250 mg|Azithromycin
+MED000043,Azithral 250 mg,Azithromycin,Alembic,250 mg,Tablet,15 Tablets,Antibiotic,Schedule H,78.05,68.68,12,Azithral|Azithral 250 mg|Azithromycin
+MED000044,Azithral 250 mg,Azithromycin,Alembic,250 mg,Tablet,20 Tablets,Antibiotic,Schedule H,79.4,69.87,12,Azithral|Azithral 250 mg|Azithromycin
+MED000045,Azithral 250 mg,Azithromycin,Alembic,250 mg,Tablet,30 Tablets,Antibiotic,Schedule H,80.75,71.06,12,Azithral|Azithral 250 mg|Azithromycin
+MED000046,Azithral 250 mg,Azithromycin,Alembic,250 mg,Tablet,60 Tablets,Antibiotic,Schedule H,82.1,72.25,12,Azithral|Azithral 250 mg|Azithromycin
+MED000047,Azithral 500 mg,Azithromycin,Alembic,500 mg,Tablet,10 Tablets,Antibiotic,Schedule H,83.45,73.44,12,Azithral|Azithral 500 mg|Azithromycin
+MED000048,Azithral 500 mg,Azithromycin,Alembic,500 mg,Tablet,15 Tablets,Antibiotic,Schedule H,84.8,74.62,12,Azithral|Azithral 500 mg|Azithromycin
+MED000049,Azithral 500 mg,Azithromycin,Alembic,500 mg,Tablet,20 Tablets,Antibiotic,Schedule H,86.15,75.81,12,Azithral|Azithral 500 mg|Azithromycin
+MED000050,Azithral 500 mg,Azithromycin,Alembic,500 mg,Tablet,30 Tablets,Antibiotic,Schedule H,87.5,77.0,12,Azithral|Azithral 500 mg|Azithromycin
+MED000051,Azithral 500 mg,Azithromycin,Alembic,500 mg,Tablet,60 Tablets,Antibiotic,Schedule H,88.85,78.19,12,Azithral|Azithral 500 mg|Azithromycin
+MED000052,Azee 250 mg,Azithromycin,Cipla,250 mg,Tablet,10 Tablets,Antibiotic,Schedule H,90.2,79.38,12,Azee|Azee 250 mg|Azithromycin
+MED000053,Azee 250 mg,Azithromycin,Cipla,250 mg,Tablet,15 Tablets,Antibiotic,Schedule H,91.55,80.56,12,Azee|Azee 250 mg|Azithromycin
+MED000054,Azee 250 mg,Azithromycin,Cipla,250 mg,Tablet,20 Tablets,Antibiotic,Schedule H,92.9,81.75,12,Azee|Azee 250 mg|Azithromycin
+MED000055,Azee 250 mg,Azithromycin,Cipla,250 mg,Tablet,30 Tablets,Antibiotic,Schedule H,94.25,82.94,12,Azee|Azee 250 mg|Azithromycin
+MED000056,Azee 250 mg,Azithromycin,Cipla,250 mg,Tablet,60 Tablets,Antibiotic,Schedule H,95.6,84.13,12,Azee|Azee 250 mg|Azithromycin
+MED000057,Azee 500 mg,Azithromycin,Cipla,500 mg,Tablet,10 Tablets,Antibiotic,Schedule H,96.95,85.32,12,Azee|Azee 500 mg|Azithromycin
+MED000058,Azee 500 mg,Azithromycin,Cipla,500 mg,Tablet,15 Tablets,Antibiotic,Schedule H,98.3,86.5,12,Azee|Azee 500 mg|Azithromycin
+MED000059,Azee 500 mg,Azithromycin,Cipla,500 mg,Tablet,20 Tablets,Antibiotic,Schedule H,99.65,87.69,12,Azee|Azee 500 mg|Azithromycin
+MED000060,Azee 500 mg,Azithromycin,Cipla,500 mg,Tablet,30 Tablets,Antibiotic,Schedule H,101.0,88.88,12,Azee|Azee 500 mg|Azithromycin
+MED000061,Azee 500 mg,Azithromycin,Cipla,500 mg,Tablet,60 Tablets,Antibiotic,Schedule H,102.35,90.07,12,Azee|Azee 500 mg|Azithromycin
+MED000062,Pantocid 20 mg,Pantoprazole,Sun Pharma,20 mg,Tablet,10 Tablets,Gastro,Schedule H,103.7,91.26,12,Pantocid|Pantocid 20 mg|Pantoprazole
+MED000063,Pantocid 20 mg,Pantoprazole,Sun Pharma,20 mg,Tablet,15 Tablets,Gastro,Schedule H,105.05,92.44,12,Pantocid|Pantocid 20 mg|Pantoprazole
+MED000064,Pantocid 20 mg,Pantoprazole,Sun Pharma,20 mg,Tablet,20 Tablets,Gastro,Schedule H,106.4,93.63,12,Pantocid|Pantocid 20 mg|Pantoprazole
+MED000065,Pantocid 20 mg,Pantoprazole,Sun Pharma,20 mg,Tablet,30 Tablets,Gastro,Schedule H,107.75,94.82,12,Pantocid|Pantocid 20 mg|Pantoprazole
+MED000066,Pantocid 20 mg,Pantoprazole,Sun Pharma,20 mg,Tablet,60 Tablets,Gastro,Schedule H,109.1,96.01,12,Pantocid|Pantocid 20 mg|Pantoprazole
+MED000067,Pantocid 40 mg,Pantoprazole,Sun Pharma,40 mg,Tablet,10 Tablets,Gastro,Schedule H,110.45,97.2,12,Pantocid|Pantocid 40 mg|Pantoprazole
+MED000068,Pantocid 40 mg,Pantoprazole,Sun Pharma,40 mg,Tablet,15 Tablets,Gastro,Schedule H,111.8,98.38,12,Pantocid|Pantocid 40 mg|Pantoprazole
+MED000069,Pantocid 40 mg,Pantoprazole,Sun Pharma,40 mg,Tablet,20 Tablets,Gastro,Schedule H,113.15,99.57,12,Pantocid|Pantocid 40 mg|Pantoprazole
+MED000070,Pantocid 40 mg,Pantoprazole,Sun Pharma,40 mg,Tablet,30 Tablets,Gastro,Schedule H,114.5,100.76,12,Pantocid|Pantocid 40 mg|Pantoprazole
+MED000071,Pantocid 40 mg,Pantoprazole,Sun Pharma,40 mg,Tablet,60 Tablets,Gastro,Schedule H,115.85,101.95,12,Pantocid|Pantocid 40 mg|Pantoprazole
+MED000072,Pan-D 40 mg,Pantoprazole + Domperidone,Alkem,40 mg,Capsule,10 Tablets,Gastro,Schedule H,117.2,103.14,12,Pan-D|Pan-D 40 mg|Pantoprazole + Domperidone
+MED000073,Pan-D 40 mg,Pantoprazole + Domperidone,Alkem,40 mg,Capsule,15 Tablets,Gastro,Schedule H,118.55,104.32,12,Pan-D|Pan-D 40 mg|Pantoprazole + Domperidone
+MED000074,Pan-D 40 mg,Pantoprazole + Domperidone,Alkem,40 mg,Capsule,20 Tablets,Gastro,Schedule H,119.9,105.51,12,Pan-D|Pan-D 40 mg|Pantoprazole + Domperidone
+MED000075,Pan-D 40 mg,Pantoprazole + Domperidone,Alkem,40 mg,Capsule,30 Tablets,Gastro,Schedule H,121.25,106.7,12,Pan-D|Pan-D 40 mg|Pantoprazole + Domperidone
+MED000076,Pan-D 40 mg,Pantoprazole + Domperidone,Alkem,40 mg,Capsule,60 Tablets,Gastro,Schedule H,122.6,107.89,12,Pan-D|Pan-D 40 mg|Pantoprazole + Domperidone
+MED000077,Shelcal 500 mg,Calcium + Vitamin D3,Torrent,500 mg,Tablet,10 Tablets,Supplement,OTC,123.95,109.08,12,Shelcal|Shelcal 500 mg|Calcium + Vitamin D3
+MED000078,Shelcal 500 mg,Calcium + Vitamin D3,Torrent,500 mg,Tablet,15 Tablets,Supplement,OTC,125.3,110.26,12,Shelcal|Shelcal 500 mg|Calcium + Vitamin D3
+MED000079,Shelcal 500 mg,Calcium + Vitamin D3,Torrent,500 mg,Tablet,20 Tablets,Supplement,OTC,126.65,111.45,12,Shelcal|Shelcal 500 mg|Calcium + Vitamin D3
+MED000080,Shelcal 500 mg,Calcium + Vitamin D3,Torrent,500 mg,Tablet,30 Tablets,Supplement,OTC,128.0,112.64,12,Shelcal|Shelcal 500 mg|Calcium + Vitamin D3
+MED000081,Shelcal 500 mg,Calcium + Vitamin D3,Torrent,500 mg,Tablet,60 Tablets,Supplement,OTC,129.35,113.83,12,Shelcal|Shelcal 500 mg|Calcium + Vitamin D3
+MED000082,Limcee 500 mg,Vitamin C,Abbott,500 mg,Tablet,10 Tablets,Supplement,OTC,130.7,115.02,12,Limcee|Limcee 500 mg|Vitamin C
+MED000083,Limcee 500 mg,Vitamin C,Abbott,500 mg,Tablet,15 Tablets,Supplement,OTC,132.05,116.2,12,Limcee|Limcee 500 mg|Vitamin C
+MED000084,Limcee 500 mg,Vitamin C,Abbott,500 mg,Tablet,20 Tablets,Supplement,OTC,133.4,117.39,12,Limcee|Limcee 500 mg|Vitamin C
+MED000085,Limcee 500 mg,Vitamin C,Abbott,500 mg,Tablet,30 Tablets,Supplement,OTC,134.75,118.58,12,Limcee|Limcee 500 mg|Vitamin C
+MED000086,Limcee 500 mg,Vitamin C,Abbott,500 mg,Tablet,60 Tablets,Supplement,OTC,136.1,119.77,12,Limcee|Limcee 500 mg|Vitamin C
+MED000087,Ecosprin 75 mg,Aspirin,USV,75 mg,Tablet,10 Tablets,Cardiac,Schedule H,137.45,120.96,12,Ecosprin|Ecosprin 75 mg|Aspirin
+MED000088,Ecosprin 75 mg,Aspirin,USV,75 mg,Tablet,15 Tablets,Cardiac,Schedule H,138.8,122.14,12,Ecosprin|Ecosprin 75 mg|Aspirin
+MED000089,Ecosprin 75 mg,Aspirin,USV,75 mg,Tablet,20 Tablets,Cardiac,Schedule H,140.15,123.33,12,Ecosprin|Ecosprin 75 mg|Aspirin
+MED000090,Ecosprin 75 mg,Aspirin,USV,75 mg,Tablet,30 Tablets,Cardiac,Schedule H,141.5,124.52,12,Ecosprin|Ecosprin 75 mg|Aspirin
+MED000091,Ecosprin 75 mg,Aspirin,USV,75 mg,Tablet,60 Tablets,Cardiac,Schedule H,142.85,125.71,12,Ecosprin|Ecosprin 75 mg|Aspirin
+MED000092,Ecosprin 150 mg,Aspirin,USV,150 mg,Tablet,10 Tablets,Cardiac,Schedule H,144.2,126.9,12,Ecosprin|Ecosprin 150 mg|Aspirin
+MED000093,Ecosprin 150 mg,Aspirin,USV,150 mg,Tablet,15 Tablets,Cardiac,Schedule H,145.55,128.08,12,Ecosprin|Ecosprin 150 mg|Aspirin
+MED000094,Ecosprin 150 mg,Aspirin,USV,150 mg,Tablet,20 Tablets,Cardiac,Schedule H,146.9,129.27,12,Ecosprin|Ecosprin 150 mg|Aspirin
+MED000095,Ecosprin 150 mg,Aspirin,USV,150 mg,Tablet,30 Tablets,Cardiac,Schedule H,148.25,130.46,12,Ecosprin|Ecosprin 150 mg|Aspirin
+MED000096,Ecosprin 150 mg,Aspirin,USV,150 mg,Tablet,60 Tablets,Cardiac,Schedule H,149.6,131.65,12,Ecosprin|Ecosprin 150 mg|Aspirin
+MED000097,Telma 20 mg,Telmisartan,Glenmark,20 mg,Tablet,10 Tablets,Hypertension,Schedule H,150.95,132.84,12,Telma|Telma 20 mg|Telmisartan
+MED000098,Telma 20 mg,Telmisartan,Glenmark,20 mg,Tablet,15 Tablets,Hypertension,Schedule H,152.3,134.02,12,Telma|Telma 20 mg|Telmisartan
+MED000099,Telma 20 mg,Telmisartan,Glenmark,20 mg,Tablet,20 Tablets,Hypertension,Schedule H,153.65,135.21,12,Telma|Telma 20 mg|Telmisartan
+MED000100,Telma 20 mg,Telmisartan,Glenmark,20 mg,Tablet,30 Tablets,Hypertension,Schedule H,155.0,136.4,12,Telma|Telma 20 mg|Telmisartan
+MED000101,Telma 20 mg,Telmisartan,Glenmark,20 mg,Tablet,60 Tablets,Hypertension,Schedule H,156.35,137.59,12,Telma|Telma 20 mg|Telmisartan
+MED000102,Telma 40 mg,Telmisartan,Glenmark,40 mg,Tablet,10 Tablets,Hypertension,Schedule H,157.7,138.78,12,Telma|Telma 40 mg|Telmisartan
+MED000103,Telma 40 mg,Telmisartan,Glenmark,40 mg,Tablet,15 Tablets,Hypertension,Schedule H,159.05,139.96,12,Telma|Telma 40 mg|Telmisartan
+MED000104,Telma 40 mg,Telmisartan,Glenmark,40 mg,Tablet,20 Tablets,Hypertension,Schedule H,160.4,141.15,12,Telma|Telma 40 mg|Telmisartan
+MED000105,Telma 40 mg,Telmisartan,Glenmark,40 mg,Tablet,30 Tablets,Hypertension,Schedule H,161.75,142.34,12,Telma|Telma 40 mg|Telmisartan
+MED000106,Telma 40 mg,Telmisartan,Glenmark,40 mg,Tablet,60 Tablets,Hypertension,Schedule H,163.1,143.53,12,Telma|Telma 40 mg|Telmisartan
+MED000107,Telma 80 mg,Telmisartan,Glenmark,80 mg,Tablet,10 Tablets,Hypertension,Schedule H,164.45,144.72,12,Telma|Telma 80 mg|Telmisartan
+MED000108,Telma 80 mg,Telmisartan,Glenmark,80 mg,Tablet,15 Tablets,Hypertension,Schedule H,165.8,145.9,12,Telma|Telma 80 mg|Telmisartan
+MED000109,Telma 80 mg,Telmisartan,Glenmark,80 mg,Tablet,20 Tablets,Hypertension,Schedule H,167.15,147.09,12,Telma|Telma 80 mg|Telmisartan
+MED000110,Telma 80 mg,Telmisartan,Glenmark,80 mg,Tablet,30 Tablets,Hypertension,Schedule H,168.5,148.28,12,Telma|Telma 80 mg|Telmisartan
+MED000111,Telma 80 mg,Telmisartan,Glenmark,80 mg,Tablet,60 Tablets,Hypertension,Schedule H,169.85,149.47,12,Telma|Telma 80 mg|Telmisartan
+MED000112,Glycomet 500 mg,Metformin,USV,500 mg,Tablet,10 Tablets,Diabetes,Schedule H,171.2,150.66,12,Glycomet|Glycomet 500 mg|Metformin
+MED000113,Glycomet 500 mg,Metformin,USV,500 mg,Tablet,15 Tablets,Diabetes,Schedule H,172.55,151.84,12,Glycomet|Glycomet 500 mg|Metformin
+MED000114,Glycomet 500 mg,Metformin,USV,500 mg,Tablet,20 Tablets,Diabetes,Schedule H,173.9,153.03,12,Glycomet|Glycomet 500 mg|Metformin
+MED000115,Glycomet 500 mg,Metformin,USV,500 mg,Tablet,30 Tablets,Diabetes,Schedule H,175.25,154.22,12,Glycomet|Glycomet 500 mg|Metformin
+MED000116,Glycomet 500 mg,Metformin,USV,500 mg,Tablet,60 Tablets,Diabetes,Schedule H,176.6,155.41,12,Glycomet|Glycomet 500 mg|Metformin
+MED000117,Glycomet 850 mg,Metformin,USV,850 mg,Tablet,10 Tablets,Diabetes,Schedule H,177.95,156.6,12,Glycomet|Glycomet 850 mg|Metformin
+MED000118,Glycomet 850 mg,Metformin,USV,850 mg,Tablet,15 Tablets,Diabetes,Schedule H,179.3,157.78,12,Glycomet|Glycomet 850 mg|Metformin
+MED000119,Glycomet 850 mg,Metformin,USV,850 mg,Tablet,20 Tablets,Diabetes,Schedule H,180.65,158.97,12,Glycomet|Glycomet 850 mg|Metformin
+MED000120,Glycomet 850 mg,Metformin,USV,850 mg,Tablet,30 Tablets,Diabetes,Schedule H,182.0,160.16,12,Glycomet|Glycomet 850 mg|Metformin
+MED000121,Glycomet 850 mg,Metformin,USV,850 mg,Tablet,60 Tablets,Diabetes,Schedule H,183.35,161.35,12,Glycomet|Glycomet 850 mg|Metformin
+MED000122,Glycomet 1000 mg,Metformin,USV,1000 mg,Tablet,10 Tablets,Diabetes,Schedule H,184.7,162.54,12,Glycomet|Glycomet 1000 mg|Metformin
+MED000123,Glycomet 1000 mg,Metformin,USV,1000 mg,Tablet,15 Tablets,Diabetes,Schedule H,186.05,163.72,12,Glycomet|Glycomet 1000 mg|Metformin
+MED000124,Glycomet 1000 mg,Metformin,USV,1000 mg,Tablet,20 Tablets,Diabetes,Schedule H,187.4,164.91,12,Glycomet|Glycomet 1000 mg|Metformin
+MED000125,Glycomet 1000 mg,Metformin,USV,1000 mg,Tablet,30 Tablets,Diabetes,Schedule H,188.75,166.1,12,Glycomet|Glycomet 1000 mg|Metformin
+MED000126,Glycomet 1000 mg,Metformin,USV,1000 mg,Tablet,60 Tablets,Diabetes,Schedule H,190.1,167.29,12,Glycomet|Glycomet 1000 mg|Metformin
+MED000127,Montek LC 10 mg,Montelukast + Levocetirizine,Sun Pharma,10 mg,Tablet,10 Tablets,Allergy,Schedule H,191.45,168.48,12,Montek LC|Montek LC 10 mg|Montelukast + Levocetirizine
+MED000128,Montek LC 10 mg,Montelukast + Levocetirizine,Sun Pharma,10 mg,Tablet,15 Tablets,Allergy,Schedule H,192.8,169.66,12,Montek LC|Montek LC 10 mg|Montelukast + Levocetirizine
+MED000129,Montek LC 10 mg,Montelukast + Levocetirizine,Sun Pharma,10 mg,Tablet,20 Tablets,Allergy,Schedule H,194.15,170.85,12,Montek LC|Montek LC 10 mg|Montelukast + Levocetirizine
+MED000130,Montek LC 10 mg,Montelukast + Levocetirizine,Sun Pharma,10 mg,Tablet,30 Tablets,Allergy,Schedule H,195.5,172.04,12,Montek LC|Montek LC 10 mg|Montelukast + Levocetirizine
+MED000131,Montek LC 10 mg,Montelukast + Levocetirizine,Sun Pharma,10 mg,Tablet,60 Tablets,Allergy,Schedule H,196.85,173.23,12,Montek LC|Montek LC 10 mg|Montelukast + Levocetirizine
+MED000132,Allegra 120 mg,Fexofenadine,Sanofi,120 mg,Tablet,10 Tablets,Allergy,OTC,198.2,174.42,12,Allegra|Allegra 120 mg|Fexofenadine
+MED000133,Allegra 120 mg,Fexofenadine,Sanofi,120 mg,Tablet,15 Tablets,Allergy,OTC,199.55,175.6,12,Allegra|Allegra 120 mg|Fexofenadine
+MED000134,Allegra 120 mg,Fexofenadine,Sanofi,120 mg,Tablet,20 Tablets,Allergy,OTC,200.9,176.79,12,Allegra|Allegra 120 mg|Fexofenadine
+MED000135,Allegra 120 mg,Fexofenadine,Sanofi,120 mg,Tablet,30 Tablets,Allergy,OTC,202.25,177.98,12,Allegra|Allegra 120 mg|Fexofenadine
+MED000136,Allegra 120 mg,Fexofenadine,Sanofi,120 mg,Tablet,60 Tablets,Allergy,OTC,203.6,179.17,12,Allegra|Allegra 120 mg|Fexofenadine
+MED000137,Allegra 180 mg,Fexofenadine,Sanofi,180 mg,Tablet,10 Tablets,Allergy,OTC,204.95,180.36,12,Allegra|Allegra 180 mg|Fexofenadine
+MED000138,Allegra 180 mg,Fexofenadine,Sanofi,180 mg,Tablet,15 Tablets,Allergy,OTC,206.3,181.54,12,Allegra|Allegra 180 mg|Fexofenadine
+MED000139,Allegra 180 mg,Fexofenadine,Sanofi,180 mg,Tablet,20 Tablets,Allergy,OTC,207.65,182.73,12,Allegra|Allegra 180 mg|Fexofenadine
+MED000140,Allegra 180 mg,Fexofenadine,Sanofi,180 mg,Tablet,30 Tablets,Allergy,OTC,209.0,183.92,12,Allegra|Allegra 180 mg|Fexofenadine
+MED000141,Allegra 180 mg,Fexofenadine,Sanofi,180 mg,Tablet,60 Tablets,Allergy,OTC,210.35,185.11,12,Allegra|Allegra 180 mg|Fexofenadine
+MED000142,Becosules,Vitamin B Complex,Pfizer,,Capsule,10 Tablets,Supplement,OTC,211.7,186.3,12,Becosules|Becosules|Vitamin B Complex
+MED000143,Becosules,Vitamin B Complex,Pfizer,,Capsule,15 Tablets,Supplement,OTC,213.05,187.48,12,Becosules|Becosules|Vitamin B Complex
+MED000144,Becosules,Vitamin B Complex,Pfizer,,Capsule,20 Tablets,Supplement,OTC,214.4,188.67,12,Becosules|Becosules|Vitamin B Complex
+MED000145,Becosules,Vitamin B Complex,Pfizer,,Capsule,30 Tablets,Supplement,OTC,215.75,189.86,12,Becosules|Becosules|Vitamin B Complex
+MED000146,Becosules,Vitamin B Complex,Pfizer,,Capsule,60 Tablets,Supplement,OTC,217.1,191.05,12,Becosules|Becosules|Vitamin B Complex
+MED000147,Neurobion Forte,Vitamin B Complex,P&G,,Tablet,10 Tablets,Supplement,OTC,218.45,192.24,12,Neurobion Forte|Neurobion Forte|Vitamin B Complex
+MED000148,Neurobion Forte,Vitamin B Complex,P&G,,Tablet,15 Tablets,Supplement,OTC,219.8,193.42,12,Neurobion Forte|Neurobion Forte|Vitamin B Complex
+MED000149,Neurobion Forte,Vitamin B Complex,P&G,,Tablet,20 Tablets,Supplement,OTC,221.15,194.61,12,Neurobion Forte|Neurobion Forte|Vitamin B Complex
+MED000150,Neurobion Forte,Vitamin B Complex,P&G,,Tablet,30 Tablets,Supplement,OTC,222.5,195.8,12,Neurobion Forte|Neurobion Forte|Vitamin B Complex
+MED000151,Neurobion Forte,Vitamin B Complex,P&G,,Tablet,60 Tablets,Supplement,OTC,223.85,196.99,12,Neurobion Forte|Neurobion Forte|Vitamin B Complex
+MED000152,Liv 52,Herbal,Himalaya,,Tablet,10 Tablets,Liver,OTC,225.2,198.18,12,Liv 52|Liv 52|Herbal
+MED000153,Liv 52,Herbal,Himalaya,,Tablet,15 Tablets,Liver,OTC,226.55,199.36,12,Liv 52|Liv 52|Herbal
+MED000154,Liv 52,Herbal,Himalaya,,Tablet,20 Tablets,Liver,OTC,227.9,200.55,12,Liv 52|Liv 52|Herbal
+MED000155,Liv 52,Herbal,Himalaya,,Tablet,30 Tablets,Liver,OTC,229.25,201.74,12,Liv 52|Liv 52|Herbal
+MED000156,Liv 52,Herbal,Himalaya,,Tablet,60 Tablets,Liver,OTC,230.6,202.93,12,Liv 52|Liv 52|Herbal
+MED000157,Liv 52,Herbal,Himalaya,,Syrup,100 mL,Liver,OTC,231.95,204.12,12,Liv 52|Liv 52|Herbal
+MED000158,Liv 52,Herbal,Himalaya,,Syrup,200 mL,Liver,OTC,233.3,205.3,12,Liv 52|Liv 52|Herbal
+MED000159,Taxim-O 200 mg,Cefixime,Alkem,200 mg,Tablet,10 Tablets,Antibiotic,Schedule H,234.65,206.49,12,Taxim-O|Taxim-O 200 mg|Cefixime
+MED000160,Taxim-O 200 mg,Cefixime,Alkem,200 mg,Tablet,15 Tablets,Antibiotic,Schedule H,236.0,207.68,12,Taxim-O|Taxim-O 200 mg|Cefixime
+MED000161,Taxim-O 200 mg,Cefixime,Alkem,200 mg,Tablet,20 Tablets,Antibiotic,Schedule H,237.35,208.87,12,Taxim-O|Taxim-O 200 mg|Cefixime
+MED000162,Taxim-O 200 mg,Cefixime,Alkem,200 mg,Tablet,30 Tablets,Antibiotic,Schedule H,238.7,210.06,12,Taxim-O|Taxim-O 200 mg|Cefixime
+MED000163,Taxim-O 200 mg,Cefixime,Alkem,200 mg,Tablet,60 Tablets,Antibiotic,Schedule H,240.05,211.24,12,Taxim-O|Taxim-O 200 mg|Cefixime
+MED000164,Cetzine 10 mg,Cetirizine,Dr Reddy's,10 mg,Tablet,10 Tablets,Allergy,OTC,241.4,212.43,12,Cetzine|Cetzine 10 mg|Cetirizine
+MED000165,Cetzine 10 mg,Cetirizine,Dr Reddy's,10 mg,Tablet,15 Tablets,Allergy,OTC,242.75,213.62,12,Cetzine|Cetzine 10 mg|Cetirizine
+MED000166,Cetzine 10 mg,Cetirizine,Dr Reddy's,10 mg,Tablet,20 Tablets,Allergy,OTC,244.1,214.81,12,Cetzine|Cetzine 10 mg|Cetirizine
+MED000167,Cetzine 10 mg,Cetirizine,Dr Reddy's,10 mg,Tablet,30 Tablets,Allergy,OTC,245.45,216.0,12,Cetzine|Cetzine 10 mg|Cetirizine
+MED000168,Cetzine 10 mg,Cetirizine,Dr Reddy's,10 mg,Tablet,60 Tablets,Allergy,OTC,246.8,217.18,12,Cetzine|Cetzine 10 mg|Cetirizine
