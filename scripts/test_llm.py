@@ -1,17 +1,17 @@
 import asyncio
 
 from app.models.order_session import OrderSession
-from app.services.llm.factory import get_llm
-from app.agents.executor import ActionExecutor
+from app.agents.planner_agent import PlannerAgent
+from app.agents.executor_agent import ExecutorAgent
+from app.agents.response_agent import ResponseAgent
 from app.services.conversation_service import ConversationService
-from app.services.response_builder import ResponseBuilder
 
 
 async def main():
 
-    llm = get_llm()
-    executor = ActionExecutor()
-    builder = ResponseBuilder()
+    planner = PlannerAgent()
+    executor = ExecutorAgent()
+    responder = ResponseAgent()
 
     session = OrderSession(
         shop_id="SHOP001",
@@ -27,7 +27,7 @@ async def main():
 
         ConversationService.add_user_message(session, prompt)
 
-        response = await llm.generate_actions(prompt, session)
+        response = await planner.generate_actions(prompt, session)
 
         print("\nActions:", response)
 
@@ -38,7 +38,7 @@ async def main():
 
         print("\nResults:", results)
 
-        reply = builder.build(results)
+        reply = responder.build(results)
 
         ConversationService.add_assistant_message(session, reply)
 

@@ -2,7 +2,7 @@ from app.services.order_service import OrderService
 from app.services.inventory_service import InventoryService
 
 
-class ActionExecutor:
+class ExecutorAgent:
 
     def __init__(self):
         self.order_service = OrderService()

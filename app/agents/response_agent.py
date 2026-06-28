@@ -21,7 +21,7 @@ def join_items(items: list) -> str:
     return ", ".join(items[:-1]) + f" and {items[-1]}"
 
 
-class ResponseBuilder:
+class ResponseAgent:
 
     def build(self, results):
 
