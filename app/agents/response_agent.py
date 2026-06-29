@@ -23,6 +23,9 @@ def join_items(items: list) -> str:
 
 class ResponseAgent:
 
+    def generate(self, results):
+        return self.build(results)
+
     def build(self, results):
 
         responses = []

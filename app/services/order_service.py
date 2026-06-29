@@ -40,7 +40,9 @@ class OrderService:
 
             if res:
                 best = res[0]
-                if best["confidence"] >= 90:
+                is_ambiguous = len(res) > 1 and res[1]["confidence"] == best["confidence"]
+
+                if best["confidence"] >= 90 and not is_ambiguous:
                     medicine = best["document"]
                 else:
                     session.pending_action = {

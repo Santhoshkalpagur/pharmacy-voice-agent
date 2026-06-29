@@ -9,5 +9,12 @@ class PlannerAgent:
         self.medicine_repo = MedicineRepository()
 
     async def generate_actions(self, message: str, session=None):
-        candidate_medicines = await self.medicine_repo.search_candidates(message)
+        import re
+        has_numbers = len(re.findall(r'\b\d+\b', message)) > 0
+
+        if has_numbers:
+            candidate_medicines = await self.medicine_repo.search_candidates(message)
+        else:
+            candidate_medicines = []
+
         return await self.llm.generate_actions(message, session, candidate_medicines)

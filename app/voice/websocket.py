@@ -1,7 +1,9 @@
 import base64
 from fastapi import APIRouter, WebSocket, WebSocketDisconnect
 from app.voice.deepgram_handler import DeepgramHandler
+from app.voice.voice_pipeline import VoicePipeline
 
+pipeline = VoicePipeline()
 router = APIRouter()
 
 
@@ -12,8 +14,16 @@ async def voice_socket(websocket: WebSocket):
 
     print("Twilio Connected")
 
-    async def transcript_callback(text):
-        print("Transcript callback:", text)
+    async def transcript_callback(transcript):
+
+        reply = await pipeline.process(
+            "+919876543210",
+            transcript,
+        )
+
+        print()
+
+        print("AI:", reply)
 
     deepgram = DeepgramHandler()
     await deepgram.connect(transcript_callback)
