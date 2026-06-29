@@ -2,6 +2,8 @@ from app.models.order_session import OrderSession, OrderItem
 from app.services.medicine_service import MedicineService
 from app.services.inventory_service import InventoryService
 from app.database.repositories.orders_repository import OrderRepository
+from app.services.medicine_resolver import MedicineResolver
+from app.services.medicine_llm_resolver import MedicineLLMResolver
 from datetime import datetime
 import uuid
 
@@ -12,6 +14,9 @@ class OrderService:
         self.inventory_service = InventoryService()
         self.medicine_service = MedicineService()
         self.order_repo = OrderRepository()
+        self.medicine_resolver = MedicineResolver()
+        self.medicine_llm_resolver = MedicineLLMResolver()
+        self._cache_loaded = False
 
     async def add_item(
         self,
@@ -22,32 +27,51 @@ class OrderService:
 
         medicines = await self.medicine_service.search(medicine_query)
 
-        if not medicines:
+        medicine = None
+        if len(medicines) == 1:
+            medicine = medicines[0]
+
+        if not medicine:
+            if not self._cache_loaded:
+                await self.medicine_resolver.load_cache()
+                self._cache_loaded = True
+
+            res = self.medicine_resolver.get_candidates_data(medicine_query, threshold=75)
+
+            if res:
+                best = res[0]
+                if best["confidence"] >= 90:
+                    medicine = best["document"]
+                else:
+                    session.pending_action = {
+                        "action": "ADD_ITEM",
+                        "matches": [c["document"] for c in res[:3]],
+                        "quantity": quantity
+                    }
+                    session.current_state = "WAITING_FOR_MEDICINE_SELECTION"
+                    return {
+                        "success": False,
+                        "requires_clarification": True,
+                        "matches": [c["medicine"] for c in res[:3]]
+                    }
+            else:
+                candidates_data = self.medicine_resolver.get_candidates_data(medicine_query, threshold=50)
+                candidates = [c["medicine"] for c in candidates_data]
+                if candidates:
+                    decision = await self.medicine_llm_resolver.resolve(
+                        medicine_query,
+                        candidates
+                    )
+                    if decision and decision.get("medicine"):
+                        medicine = await self.medicine_service.repo.find_by_brand_name(
+                            decision["medicine"]
+                        )
+
+        if not medicine:
             return {
                 "success": False,
                 "message": "Medicine not found."
             }
-
-        if len(medicines) > 1:
-
-            session.pending_action = {
-                "action": "ADD_ITEM",
-                "matches": medicines,
-                "quantity": quantity
-            }
-
-            session.current_state = "WAITING_FOR_MEDICINE_SELECTION"
-
-            return {
-                "success": False,
-                "requires_clarification": True,
-                "matches": [
-                    medicine["brand_name"]
-                    for medicine in medicines
-                ]
-            }
-
-        medicine = medicines[0]
         stock = await self.inventory_service.check_stock(
             medicine["medicine_code"]
         )

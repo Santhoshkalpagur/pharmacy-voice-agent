@@ -35,3 +35,25 @@ class MedicineRepository:
             if "_id" in doc:
                 doc["_id"] = str(doc["_id"])
         return results
+
+    async def get_all(self):
+        results = await self.collection.find().to_list(length=None)
+        for doc in results:
+            if "_id" in doc:
+                doc["_id"] = str(doc["_id"])
+        return results
+
+    async def find_by_brand_name(self, brand_name: str):
+        doc = await self.collection.find_one({"brand_name": brand_name})
+        if doc and "_id" in doc:
+            doc["_id"] = str(doc["_id"])
+        return doc
+
+    _resolver = None
+
+    async def search_candidates(self, query: str, limit: int = 5):
+        from app.services.medicine_resolver import MedicineResolver
+        if MedicineRepository._resolver is None:
+            MedicineRepository._resolver = MedicineResolver()
+            await MedicineRepository._resolver.load_cache()
+        return MedicineRepository._resolver.get_candidates(query)[:limit]
