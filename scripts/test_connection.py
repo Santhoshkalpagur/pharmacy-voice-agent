@@ -6,9 +6,9 @@ from app.database.mongodb import client
 async def test_connection():
     try:
         await client.admin.command("ping")
-        print("✅ Connected to MongoDB Atlas")
+        print(" Connected to MongoDB Atlas")
     except Exception as e:
-        print(f"❌ Connection failed: {e}")
+        print(f" Connection failed: {e}")
 
 
 if __name__ == "__main__":
